@@ -1,0 +1,5 @@
+{
+  "name": "Gelap 4.0: AI Photo Editor",
+  "description": "An AI-powered photo editing application that uses Gemini to generate professional product photos with customizable lighting, camera angles, and style references. Users can also edit images using simple text prompts.",
+  "requestFramePermissions": []
+}
